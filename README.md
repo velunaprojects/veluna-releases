@@ -37,8 +37,8 @@ SHA-256 agar file yang kamu unduh bisa diverifikasi keasliannya.
 
 | Aplikasi | Keterangan | Jalur pembaruan |
 | --- | --- | --- |
-| 🎮 **Veluna Ceria** | Game edukasi anak TK 4–6 tahun: warna, angka, huruf, dan suara hewan. Offline, tanpa iklan, tanpa login, tanpa data anak. | Dari dalam aplikasi, area orang tua → **Periksa Pembaruan** |
-| 🏫 **Veluna School** | Sandbox sekolah 3D aman anak: kota Taman Bulan, misi, dan portal challenge. | GitHub Release di repo ini, menyusul |
+| 🎮 **Veluna Ceria** | Game edukasi anak TK 4–6 tahun: warna, angka, huruf, dan suara hewan. Offline, tanpa iklan, tanpa login, tanpa data anak. | [Rilis terbaru](https://github.com/velunaprojects/veluna-releases/releases/tag/ceria-v0.1.14), lalu dari dalam aplikasi, area orang tua → **Periksa Pembaruan** |
+| 🏫 **Veluna School** | Sandbox sekolah 3D aman anak: kota Taman Bulan, misi, dan portal challenge. | [Unduh dari GitHub Release](https://github.com/velunaprojects/veluna-releases/releases/tag/school-v0.3.4) |
 
 Aplikasi Veluna lain belum dibuka untuk publik. Daftar ini hanya memuat
 aplikasi yang memang disediakan untuk diunduh.
